@@ -39432,7 +39432,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 2988,
+  "api_count": 2989,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -59312,6 +59312,13 @@
     "clean_name": "29. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/anahaber(6).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6ae3a7c8817b40855bbfa4c6&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 29
+   },
+   {
+    "name": "Star Haber 29 Kasım 2026 Ana Haber",
+    "clean_name": "29. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/2911.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0c6c9fd048d568da6774fb&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 29
    },
    {
