@@ -4,7 +4,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/1(267).jpg",
   "type": "DIZI",
   "api_path": "/api/tv-series/6a6b394ae975d61139ec197e/episodes",
-  "api_count": 8,
+  "api_count": 9,
   "bolumler": [
    {
     "name": "Başkalarının Hayatı 1. Bölüm",
@@ -61,6 +61,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/baska-b246l252m(2).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0009dbd048d568da6770f2&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 8
+   },
+   {
+    "name": "Başkalarının Hayatı 9. Bölüm",
+    "clean_name": "9. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/bhb.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b093ec1d048d568da677345&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 9
    }
   ]
  },
@@ -35655,7 +35662,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/didem_arslan_yilmazla_vazgecme_web_1242x1730_p3(2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6a8837c73a20ecdc5d37057e/episodes",
-  "api_count": 59,
+  "api_count": 60,
   "bolumler": [
    {
     "name": "Didem Arslan Yılmaz'la Vazgeçme 1. Bölüm",
@@ -36069,6 +36076,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/59(3).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b08890bd048d568da677309&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 59
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 60. Bölüm",
+    "clean_name": "60. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/60(3).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b09c519d048d568da67748d&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 60
    }
   ]
  },
@@ -39418,7 +39432,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 2987,
+  "api_count": 2988,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -58654,6 +58668,13 @@
     "clean_name": "28. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/anahaber(5).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6ae24c30817b40855bbfa48f&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 28
+   },
+   {
+    "name": "Star Haber 28 Kasım 2026 Ana Haber",
+    "clean_name": "28. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/28-kasim.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0b1262d048d568da6774c8&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 28
    },
    {
