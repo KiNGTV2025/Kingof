@@ -60350,7 +60350,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/bir_sansim_olsa_web_1242x1730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/66c43f6c7f1df9cf36a27c7c/episodes",
-  "api_count": 142,
+  "api_count": 144,
   "bolumler": [
    {
     "name": "Aslı Özkaya İle Bir Şansım Olsa 242. Bölüm",
@@ -61345,6 +61345,20 @@
     "img": "https://media.startv.com.tr/star-tv/images/pzr(2).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6afff9ead048d568da6770b3&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 383
+   },
+   {
+    "name": "Aslı Özkaya İle Bir Şansım Olsa 384. Bölüm",
+    "clean_name": "384. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/bsoc.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b09436dd048d568da677358&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 384
+   },
+   {
+    "name": "Aslı Özkaya İle Bir Şansım Olsa 385. Bölüm",
+    "clean_name": "385. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/bsop.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b096813d048d568da677378&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 385
    }
   ]
  },
@@ -61353,7 +61367,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/t252lin-sahin (2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393731f7378a107c20b90c/episodes",
-  "api_count": 541,
+  "api_count": 542,
   "bolumler": [
    {
     "name": "Tülin Şahin ile Moda 1. Bölüm",
@@ -65141,6 +65155,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/t252lin (2).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6afffd64d048d568da6770b9&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 542
+   },
+   {
+    "name": "Tülin Şahin ile Moda 543. Bölüm",
+    "clean_name": "543. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/t252lin (2).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0968d1d048d568da67737a&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 543
    }
   ]
  },
