@@ -39432,7 +39432,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 2989,
+  "api_count": 2990,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -59938,6 +59938,13 @@
     "episode_num": 30
    },
    {
+    "name": "Star Haber 30 Kasım 2026 Ana Haber",
+    "clean_name": "30. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/3011.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0db948d048d568da67754c&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 30
+   },
+   {
     "name": "Star Haber 31 Ağustos 2018 Ana Haber",
     "clean_name": "31. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/35f3b13c4019a67bcd73c751.jpg",
@@ -65170,7 +65177,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/5497895343908a50656374e6.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65391211f7378a107c20a549/episodes",
-  "api_count": 458,
+  "api_count": 459,
   "bolumler": [
    {
     "name": "Vahe ile Evdeki Mutluluk 1. Bölüm",
@@ -68377,6 +68384,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/s(3).png",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6affd9cdd048d568da6770a4&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 459
+   },
+   {
+    "name": "Vahe ile Evdeki Mutluluk 460. Bölüm - Afyonkarahisar",
+    "clean_name": "460. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/vahe(16).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b091b81d048d568da677322&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 460
    }
   ]
  },
