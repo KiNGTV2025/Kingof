@@ -70158,6 +70158,18 @@
     "url": "https://httxxkbiqd.erbvr.com/vms/5/a6/d5/5a6d5870-f0d9-4573-9b54-f827caea9532/5a6d5870-f0d9-4573-9b54-f827caea9532_1080p_3000k.mp4",
     "page": "https://www.atv.com.tr/atv-ana-haber/10388-bolum/izle",
     "order": 10388
+   },
+   {
+    "name": "10389/Izle",
+    "url": "https://httxxkbiqd.erbvr.com/vms/1/ee/f2/1eef2d41-a373-489b-92b9-894b57b2cc42/1eef2d41-a373-489b-92b9-894b57b2cc42_1080p_3000k.mp4",
+    "page": "https://www.atv.com.tr/atv-ana-haber/10389-bolum/izle",
+    "order": 10389
+   },
+   {
+    "name": "10390/Izle",
+    "url": "https://httxxkbiqd.erbvr.com/vms/1/cb/84/1cb84553-6e3e-4103-a7e6-e7902dada26a/1cb84553-6e3e-4103-a7e6-e7902dada26a_1080p_3000k.mp4",
+    "page": "https://www.atv.com.tr/atv-ana-haber/10390-bolum/izle",
+    "order": 10390
    }
   ]
  },
@@ -84703,6 +84715,12 @@
     "url": "https://httxxkbiqd.erbvr.com/vms/8/7f/66/87f6639c-4fa7-4314-a053-c3d3cd5aff28/87f6639c-4fa7-4314-a053-c3d3cd5aff28_1080p_3000k.mp4",
     "page": "https://www.atv.com.tr/kahvalti-haberleri/2429-bolum/izle",
     "order": 2429
+   },
+   {
+    "name": "2430/Izle. Bölüm",
+    "url": "https://httxxkbiqd.erbvr.com/vms/5/7b/c8/57bc8bb4-1dbf-4a89-a3da-0a0692854ac3/57bc8bb4-1dbf-4a89-a3da-0a0692854ac3_1080p_3000k.mp4",
+    "page": "https://www.atv.com.tr/kahvalti-haberleri/2430-bolum/izle",
+    "order": 2430
    }
   ]
  },
@@ -93266,6 +93284,12 @@
     "url": "https://httxxkbiqd.erbvr.com/vms/0/70/10/07010aae-c73e-4c0b-b090-3076284d35df/07010aae-c73e-4c0b-b090-3076284d35df_1080p_3000k.mp4",
     "page": "https://www.atv.com.tr/gun-ortasi-bulteni/1432-bolum/izle",
     "order": 1432
+   },
+   {
+    "name": "1433/Izle. Bölüm",
+    "url": "https://httxxkbiqd.erbvr.com/vms/8/e9/de/8e9de47a-7268-4f8a-b2fb-38e0ed7e9c67/8e9de47a-7268-4f8a-b2fb-38e0ed7e9c67_1080p_3000k.mp4",
+    "page": "https://www.atv.com.tr/gun-ortasi-bulteni/1433-bolum/izle",
+    "order": 1433
    }
   ]
  },
