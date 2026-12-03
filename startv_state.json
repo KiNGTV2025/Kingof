@@ -39432,7 +39432,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 2990,
+  "api_count": 2992,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -40128,6 +40128,13 @@
     "episode_num": 1
    },
    {
+    "name": "Star Haber 1 Aralık 2026 Ana Haber",
+    "clean_name": "1. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/0112.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0f0e41d048d568da677575&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 1
+   },
+   {
     "name": "Star Haber 2 Eylül 2018 Ana Haber",
     "clean_name": "2. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/d96c0ced4fd9be57149d1b9f.jpg",
@@ -40818,6 +40825,13 @@
     "clean_name": "2. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/haber2ksm.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6ae8cfe92e4fb35504823692&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 2
+   },
+   {
+    "name": "Star Haber 2 Aralık 2026 Ana Haber",
+    "clean_name": "2. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/0212.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b106ad3d048d568da677602&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 2
    },
    {
@@ -114166,7 +114180,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/d(10).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6abd13b7d3270c47b7874044/episodes",
-  "api_count": 36,
+  "api_count": 38,
   "bolumler": [
    {
     "name": "Cansu Canan ile Bugün 1. Bölüm",
@@ -114419,6 +114433,20 @@
     "img": "https://media.startv.com.tr/star-tv/images/cansu37web.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0e97b4d048d568da67755d&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 37
+   },
+   {
+    "name": "Cansu Canan ile Bugün 38. Bölüm",
+    "clean_name": "38. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/cansu38web.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0fdc40d048d568da6775d9&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 38
+   },
+   {
+    "name": "Cansu Canan ile Bugün 39. Bölüm",
+    "clean_name": "39. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/39(5).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1129bbd048d568da677626&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 39
    }
   ]
  }
