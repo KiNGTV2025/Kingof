@@ -106,7 +106,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sevd.jpg",
   "type": "DIZI",
   "api_path": "/api/tv-series/691c514ec81e9c51371f99b1/episodes",
-  "api_count": 26,
+  "api_count": 27,
   "bolumler": [
    {
     "name": "Sevdiğim Sensin 1. Bölüm",
@@ -289,6 +289,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/sevdid.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b07fb52d048d568da6772c9&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 26
+   },
+   {
+    "name": "Sevdiğim Sensin 27. Bölüm",
+    "clean_name": "27. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/1290.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1150e9d048d568da677632&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 27
    }
   ]
  },
@@ -35662,7 +35669,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/didem_arslan_yilmazla_vazgecme_web_1242x1730_p3(2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6a8837c73a20ecdc5d37057e/episodes",
-  "api_count": 60,
+  "api_count": 65,
   "bolumler": [
    {
     "name": "Didem Arslan Yılmaz'la Vazgeçme 1. Bölüm",
@@ -36083,6 +36090,41 @@
     "img": "https://media.startv.com.tr/star-tv/images/60(3).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b09c519d048d568da67748d&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 60
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 61. Bölüm",
+    "clean_name": "61. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/1(288).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0dc019d048d568da677553&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 61
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 62. Bölüm",
+    "clean_name": "62. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/vazgecme_blm62.mp4_snapshot_02.37.44.994.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0f19e8d048d568da677580&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 62
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 63. Bölüm",
+    "clean_name": "63. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/j.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b106d19d048d568da677608&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 63
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 64. Bölüm",
+    "clean_name": "64. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/g(2).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b11a557d048d568da67763e&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 64
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 65. Bölüm",
+    "clean_name": "65. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/ide246.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b12fc95d048d568da6777fb&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 65
    }
   ]
  },
