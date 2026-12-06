@@ -4,7 +4,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/1(267).jpg",
   "type": "DIZI",
   "api_path": "/api/tv-series/6a6b394ae975d61139ec197e/episodes",
-  "api_count": 9,
+  "api_count": 10,
   "bolumler": [
    {
     "name": "Başkalarının Hayatı 1. Bölüm",
@@ -68,6 +68,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/bhb.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b093ec1d048d568da677345&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 9
+   },
+   {
+    "name": "Başkalarının Hayatı 10. Bölüm",
+    "clean_name": "10. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/1920(58).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b127e19d048d568da6776a6&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 10
    }
   ]
  },
@@ -39474,7 +39481,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 2994,
+  "api_count": 2995,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -42953,6 +42960,13 @@
     "clean_name": "5. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/haber5ksm.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6aeccbd742746daf396f2322&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 5
+   },
+   {
+    "name": "Star Haber 5 Aralık 2026 Ana Haber",
+    "clean_name": "5. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/5-aralik.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b14557fd048d568da677821&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 5
    },
    {
