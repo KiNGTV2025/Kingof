@@ -35676,7 +35676,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/didem_arslan_yilmazla_vazgecme_web_1242x1730_p3(2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6a8837c73a20ecdc5d37057e/episodes",
-  "api_count": 65,
+  "api_count": 66,
   "bolumler": [
    {
     "name": "Didem Arslan Yılmaz'la Vazgeçme 1. Bölüm",
@@ -36132,6 +36132,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/ide246.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b12fc95d048d568da6777fb&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 65
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 66. Bölüm",
+    "clean_name": "66. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/vazge231me(2).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1710f0d048d568da6778b9&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 66
    }
   ]
  },
@@ -114285,7 +114292,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/d(10).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6abd13b7d3270c47b7874044/episodes",
-  "api_count": 40,
+  "api_count": 41,
   "bolumler": [
    {
     "name": "Cansu Canan ile Bugün 1. Bölüm",
@@ -114566,6 +114573,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/41(9).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b16790bd048d568da677884&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 41
+   },
+   {
+    "name": "Cansu Canan ile Bugün 42. Bölüm",
+    "clean_name": "42. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/cansu42.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b17d3d0d048d568da6778d0&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 42
    }
   ]
  }
