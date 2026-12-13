@@ -39523,7 +39523,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 3000,
+  "api_count": 3002,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -47177,6 +47177,13 @@
     "episode_num": 11
    },
    {
+    "name": "Star Haber 11 Aralık 2026 Ana Haber",
+    "clean_name": "11. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/anahaber(4).png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1c4012bd2a1d5e0ac32c87&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 11
+   },
+   {
     "name": "Star Haber 12 Eylül 2018 Ana Haber",
     "clean_name": "12. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/cede61c44b0882f23d22c987.jpg",
@@ -47860,6 +47867,13 @@
     "clean_name": "12. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/1211(2).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6af61d3542746daf396f2708&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 12
+   },
+   {
+    "name": "Star Haber 12 Aralık 2026 Ana Haber",
+    "clean_name": "12. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/1221.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1d8809bd2a1d5e0ac32ca0&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 12
    },
    {
