@@ -35690,7 +35690,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/didem_arslan_yilmazla_vazgecme_web_1242x1730_p3(2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6a8837c73a20ecdc5d37057e/episodes",
-  "api_count": 70,
+  "api_count": 72,
   "bolumler": [
    {
     "name": "Didem Arslan Yılmaz'la Vazgeçme 1. Bölüm",
@@ -36181,6 +36181,20 @@
     "img": "https://media.startv.com.tr/star-tv/images/vazge231me70.png",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1c3f2dbd2a1d5e0ac32c7d&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 70
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 71. Bölüm",
+    "clean_name": "71. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/didem71.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b203970bd2a1d5e0ac32d5f&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 71
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 72. Bölüm",
+    "clean_name": "72. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/didem72.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b217ea3bd2a1d5e0ac32d8a&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 72
    }
   ]
  },
@@ -39530,7 +39544,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 3003,
+  "api_count": 3006,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -49256,6 +49270,13 @@
     "episode_num": 14
    },
    {
+    "name": "Star Haber 14 Aralık 2026 Ana Haber",
+    "clean_name": "14. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/haber14aralik.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b20311abd2a1d5e0ac32d4e&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 14
+   },
+   {
     "name": "Star Haber 15 Eylül 2018 Ana Haber",
     "clean_name": "15. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/615f524348879e00e96034cf.jpg",
@@ -49949,6 +49970,13 @@
     "episode_num": 15
    },
    {
+    "name": "Star Haber 15 Aralık 2026 Ana Haber",
+    "clean_name": "15. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/haber15aralik.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b218880bd2a1d5e0ac32d91&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 15
+   },
+   {
     "name": "Star Haber 16 Eylül 2018 Ana Haber",
     "clean_name": "16. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/75069a3c4b73b39fa02d1194.jpg",
@@ -50639,6 +50667,13 @@
     "clean_name": "16. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/16-kasim.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6afb4fc9d048d568da676f57&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 16
+   },
+   {
+    "name": "Star Haber 16 Aralık 2026 Ana Haber",
+    "clean_name": "16. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/haber16aralik.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b22d704bd2a1d5e0ac32e09&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 16
    },
    {
@@ -65387,7 +65422,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/5497895343908a50656374e6.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65391211f7378a107c20a549/episodes",
-  "api_count": 460,
+  "api_count": 461,
   "bolumler": [
    {
     "name": "Vahe ile Evdeki Mutluluk 1. Bölüm",
@@ -68608,6 +68643,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/461.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1292d8d048d568da6776c3&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 461
+   },
+   {
+    "name": "Vahe ile Evdeki Mutluluk 462. Bölüm - Amasya",
+    "clean_name": "462. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/s(4).png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1b96eebd2a1d5e0ac32b26&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 462
    }
   ]
  },
@@ -114383,7 +114425,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/d(10).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6abd13b7d3270c47b7874044/episodes",
-  "api_count": 44,
+  "api_count": 47,
   "bolumler": [
    {
     "name": "Cansu Canan ile Bugün 1. Bölüm",
@@ -114692,6 +114734,27 @@
     "img": "https://media.startv.com.tr/star-tv/images/cansu45.png",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1bb810bd2a1d5e0ac32b54&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 45
+   },
+   {
+    "name": "Cansu Canan ile Bugün 46. Bölüm",
+    "clean_name": "46. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/cansucanan(5).png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1fab12bd2a1d5e0ac32cf8&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 46
+   },
+   {
+    "name": "Cansu Canan ile Bugün 47. Bölüm",
+    "clean_name": "47. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/565.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b20f494bd2a1d5e0ac32d6a&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 47
+   },
+   {
+    "name": "Cansu Canan ile Bugün 48. Bölüm",
+    "clean_name": "48. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/cansu48.png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2245acbd2a1d5e0ac32dc5&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 48
    }
   ]
  }
