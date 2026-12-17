@@ -35690,7 +35690,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/didem_arslan_yilmazla_vazgecme_web_1242x1730_p3(2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6a8837c73a20ecdc5d37057e/episodes",
-  "api_count": 73,
+  "api_count": 74,
   "bolumler": [
    {
     "name": "Didem Arslan Yılmaz'la Vazgeçme 1. Bölüm",
@@ -36202,6 +36202,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/didem73.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b22d4e6bd2a1d5e0ac32e05&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 73
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 74. Bölüm",
+    "clean_name": "74. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/didem74.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b241b2bbd2a1d5e0ac32e33&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 74
    }
   ]
  },
@@ -39551,7 +39558,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 3006,
+  "api_count": 3007,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -51367,6 +51374,13 @@
     "clean_name": "17. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/17-kasim.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6afc9a1ed048d568da676fb4&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 17
+   },
+   {
+    "name": "Star Haber 17 Aralık 2026 Ana Haber",
+    "clean_name": "17. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/haber17aralik.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b24366cbd2a1d5e0ac32e3a&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 17
    },
    {
@@ -114453,7 +114467,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/d(10).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6abd13b7d3270c47b7874044/episodes",
-  "api_count": 47,
+  "api_count": 48,
   "bolumler": [
    {
     "name": "Cansu Canan ile Bugün 1. Bölüm",
@@ -114783,6 +114797,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/cansu48.png",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2245acbd2a1d5e0ac32dc5&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 48
+   },
+   {
+    "name": "Cansu Canan ile Bugün 49. Bölüm",
+    "clean_name": "49. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/4w(4).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2395bcbd2a1d5e0ac32e1c&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 49
    }
   ]
  }
