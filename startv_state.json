@@ -35690,7 +35690,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/didem_arslan_yilmazla_vazgecme_web_1242x1730_p3(2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6a8837c73a20ecdc5d37057e/episodes",
-  "api_count": 72,
+  "api_count": 73,
   "bolumler": [
    {
     "name": "Didem Arslan Yılmaz'la Vazgeçme 1. Bölüm",
@@ -36195,6 +36195,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/didem72.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b217ea3bd2a1d5e0ac32d8a&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 72
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 73. Bölüm",
+    "clean_name": "73. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/didem73.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b22d4e6bd2a1d5e0ac32e05&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 73
    }
   ]
  },
@@ -60581,7 +60588,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/bir_sansim_olsa_web_1242x1730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/66c43f6c7f1df9cf36a27c7c/episodes",
-  "api_count": 146,
+  "api_count": 148,
   "bolumler": [
    {
     "name": "Aslı Özkaya İle Bir Şansım Olsa 242. Bölüm",
@@ -61604,6 +61611,20 @@
     "img": "https://media.startv.com.tr/star-tv/images/387f.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1293a8d048d568da6776cd&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 387
+   },
+   {
+    "name": "Aslı Özkaya İle Bir Şansım Olsa 388. Bölüm",
+    "clean_name": "388. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/bs-cte.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1b868bbd2a1d5e0ac32b11&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 388
+   },
+   {
+    "name": "Aslı Özkaya İle Bir Şansım Olsa 389. Bölüm",
+    "clean_name": "389. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/bs-pazar.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1bd945bd2a1d5e0ac32b5f&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 389
    }
   ]
  },
@@ -61612,7 +61633,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/t252lin-sahin (2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393731f7378a107c20b90c/episodes",
-  "api_count": 543,
+  "api_count": 544,
   "bolumler": [
    {
     "name": "Tülin Şahin ile Moda 1. Bölüm",
@@ -65414,6 +65435,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/t252lin (2).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b12930bd048d568da6776c5&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 544
+   },
+   {
+    "name": "Tülin Şahin ile Moda 545. Bölüm",
+    "clean_name": "545. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/t252lin (2).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1bdab1bd2a1d5e0ac32b61&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 545
    }
   ]
  },
