@@ -414,6 +414,12 @@
     "url": "https://httxxkbiqd.erbvr.com/vms/8/10/ef/810ef27b-b5cb-40b0-84ac-57f8ca8d403a/810ef27b-b5cb-40b0-84ac-57f8ca8d403a_1080p_3000k.mp4",
     "page": "https://www.atv.com.tr/gunesin-dogdugu-yer/12-bolum/izle",
     "order": 12
+   },
+   {
+    "name": "13/Izle. Bölüm",
+    "url": "https://httxxkbiqd.erbvr.com/vms/c/78/25/c78252cc-e9e9-41b4-816d-e1075530b45c/c78252cc-e9e9-41b4-816d-e1075530b45c_1080p_3000k.mp4",
+    "page": "https://www.atv.com.tr/gunesin-dogdugu-yer/13-bolum/izle",
+    "order": 13
    }
   ]
  },
@@ -70272,6 +70278,12 @@
     "url": "https://httxxkbiqd.erbvr.com/vms/a/2f/68/a2f682bd-ba07-41bc-bbe9-85c46baf6b3c/a2f682bd-ba07-41bc-bbe9-85c46baf6b3c_1080p_3000k.mp4",
     "page": "https://www.atv.com.tr/atv-ana-haber/10403-bolum/izle",
     "order": 10403
+   },
+   {
+    "name": "10404/Izle",
+    "url": "https://httxxkbiqd.erbvr.com/vms/0/2a/92/02a92941-b0e2-47ce-9253-3c9732986c1d/02a92941-b0e2-47ce-9253-3c9732986c1d_1080p_3000k.mp4",
+    "page": "https://www.atv.com.tr/atv-ana-haber/10404-bolum/izle",
+    "order": 10404
    }
   ]
  },
@@ -93496,10 +93508,22 @@
     "order": 1440
    },
    {
+    "name": "1441/Izle. Bölüm",
+    "url": "https://httxxkbiqd.erbvr.com/vms/1/c9/2c/1c92c8c8-dec6-4cfa-94dc-64ba2f251223/1c92c8c8-dec6-4cfa-94dc-64ba2f251223_1080p_3000k.mp4",
+    "page": "https://www.atv.com.tr/gun-ortasi-bulteni/1441-bolum/izle",
+    "order": 1441
+   },
+   {
     "name": "1442/Izle. Bölüm",
     "url": "https://httxxkbiqd.erbvr.com/vms/7/23/87/723871b2-37be-407a-bd15-e52c016c1d73/723871b2-37be-407a-bd15-e52c016c1d73_1080p_3000k.mp4",
     "page": "https://www.atv.com.tr/gun-ortasi-bulteni/1442-bolum/izle",
     "order": 1442
+   },
+   {
+    "name": "1443/Izle. Bölüm",
+    "url": "https://httxxkbiqd.erbvr.com/vms/0/ee/20/0ee2083b-7c9a-4c41-82bf-40de97c91856/0ee2083b-7c9a-4c41-82bf-40de97c91856_720p_2000k.mp4",
+    "page": "https://www.atv.com.tr/gun-ortasi-bulteni/1443-bolum/izle",
+    "order": 1443
    }
   ]
  },
