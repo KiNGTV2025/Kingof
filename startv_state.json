@@ -114474,7 +114474,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/d(10).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6abd13b7d3270c47b7874044/episodes",
-  "api_count": 48,
+  "api_count": 49,
   "bolumler": [
    {
     "name": "Cansu Canan ile Bugün 1. Bölüm",
@@ -114811,6 +114811,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/4w(4).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2395bcbd2a1d5e0ac32e1c&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 49
+   },
+   {
+    "name": "Cansu Canan ile Bugün 50. Bölüm",
+    "clean_name": "50. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/cansucanan(6).png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b24e88dbd2a1d5e0ac32e84&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 50
    }
   ]
  }
