@@ -120,7 +120,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sevd.jpg",
   "type": "DIZI",
   "api_path": "/api/tv-series/691c514ec81e9c51371f99b1/episodes",
-  "api_count": 28,
+  "api_count": 29,
   "bolumler": [
    {
     "name": "Sevdiğim Sensin 1. Bölüm",
@@ -317,6 +317,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/sevdigim(6).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b192912d048d568da677937&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 28
+   },
+   {
+    "name": "Sevdiğim Sensin 29. Bölüm",
+    "clean_name": "29. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/sev-bolum.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b237242bd2a1d5e0ac32e18&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 29
    }
   ]
  },
