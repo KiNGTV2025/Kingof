@@ -60630,7 +60630,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/bir_sansim_olsa_web_1242x1730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/66c43f6c7f1df9cf36a27c7c/episodes",
-  "api_count": 149,
+  "api_count": 150,
   "bolumler": [
    {
     "name": "Aslı Özkaya İle Bir Şansım Olsa 242. Bölüm",
@@ -61674,6 +61674,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/ctesi(5).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b24cb58bd2a1d5e0ac32e76&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 390
+   },
+   {
+    "name": "Aslı Özkaya İle Bir Şansım Olsa 391. Bölüm",
+    "clean_name": "391. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/pazar.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b24cb9bbd2a1d5e0ac32e7a&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 391
    }
   ]
  },
@@ -61682,7 +61689,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/t252lin-sahin (2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393731f7378a107c20b90c/episodes",
-  "api_count": 544,
+  "api_count": 545,
   "bolumler": [
    {
     "name": "Tülin Şahin ile Moda 1. Bölüm",
@@ -65491,6 +65498,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/t252lin (2).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1bdab1bd2a1d5e0ac32b61&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 545
+   },
+   {
+    "name": "Tülin Şahin ile Moda 546. Bölüm",
+    "clean_name": "546. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/t252lin (2).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b24d2f9bd2a1d5e0ac32e80&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 546
    }
   ]
  },
@@ -65499,7 +65513,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/5497895343908a50656374e6.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65391211f7378a107c20a549/episodes",
-  "api_count": 461,
+  "api_count": 462,
   "bolumler": [
    {
     "name": "Vahe ile Evdeki Mutluluk 1. Bölüm",
@@ -68727,6 +68741,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/s(4).png",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1b96eebd2a1d5e0ac32b26&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 462
+   },
+   {
+    "name": "Vahe ile Evdeki Mutluluk 463. Bölüm - Gaziantep",
+    "clean_name": "463. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/gazi.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b24d0b5bd2a1d5e0ac32e7e&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 463
    }
   ]
  },
