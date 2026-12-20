@@ -60623,7 +60623,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/bir_sansim_olsa_web_1242x1730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/66c43f6c7f1df9cf36a27c7c/episodes",
-  "api_count": 148,
+  "api_count": 149,
   "bolumler": [
    {
     "name": "Aslı Özkaya İle Bir Şansım Olsa 242. Bölüm",
@@ -61660,6 +61660,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/bs-pazar.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1bd945bd2a1d5e0ac32b5f&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 389
+   },
+   {
+    "name": "Aslı Özkaya İle Bir Şansım Olsa 390. Bölüm",
+    "clean_name": "390. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/ctesi(5).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b24cb58bd2a1d5e0ac32e76&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 390
    }
   ]
  },
