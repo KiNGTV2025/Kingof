@@ -39572,7 +39572,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 3008,
+  "api_count": 3009,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -52774,6 +52774,13 @@
     "clean_name": "19. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/19-kasim.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6aff46c4d048d568da67706f&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 19
+   },
+   {
+    "name": "Star Haber 19 Aralık 2026 Ana Haber",
+    "clean_name": "19. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/asda(4).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b26d1aabd2a1d5e0ac32eef&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 19
    },
    {
