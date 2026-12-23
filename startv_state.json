@@ -35697,7 +35697,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/didem_arslan_yilmazla_vazgecme_web_1242x1730_p3(2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6a8837c73a20ecdc5d37057e/episodes",
-  "api_count": 75,
+  "api_count": 77,
   "bolumler": [
    {
     "name": "Didem Arslan Yılmaz'la Vazgeçme 1. Bölüm",
@@ -36223,6 +36223,20 @@
     "img": "https://media.startv.com.tr/star-tv/images/didem75.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b257455bd2a1d5e0ac32ed6&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 75
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 76. Bölüm",
+    "clean_name": "76. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/didem76.png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b296d55bd2a1d5e0ac32f53&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 76
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 77. Bölüm",
+    "clean_name": "77. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/vazgecme77.png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2ad3cebd2a1d5e0ac33028&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 77
    }
   ]
  },
@@ -114544,7 +114558,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/d(10).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6abd13b7d3270c47b7874044/episodes",
-  "api_count": 50,
+  "api_count": 52,
   "bolumler": [
    {
     "name": "Cansu Canan ile Bugün 1. Bölüm",
@@ -114895,6 +114909,20 @@
     "img": "https://media.startv.com.tr/star-tv/images/cansu51web.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b28e48cbd2a1d5e0ac32f3e&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 51
+   },
+   {
+    "name": "Cansu Canan ile Bugün 52. Bölüm",
+    "clean_name": "52. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/ccw(3).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2a386cbd2a1d5e0ac3300c&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 52
+   },
+   {
+    "name": "Cansu Canan ile Bugün 53. Bölüm",
+    "clean_name": "53. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/baso.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2b8641bd2a1d5e0ac330aa&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 53
    }
   ]
  }
