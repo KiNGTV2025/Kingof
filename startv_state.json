@@ -39614,7 +39614,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 3015,
+  "api_count": 3016,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -57684,6 +57684,13 @@
     "episode_num": 26
    },
    {
+    "name": "Star Haber 26 Aralık 2026 Ana Haber",
+    "clean_name": "26. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/osman-m252ft252oglu-b246l252m-tm-yeni-2026-2-rev.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b300210dd670fef6193bdc2&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 26
+   },
+   {
     "name": "Star Haber 27 Eylül 2018 Ana Haber",
     "clean_name": "27. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/c939545e451a83085479fc1a.jpg",
@@ -60714,7 +60721,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/bir_sansim_olsa_web_1242x1730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/66c43f6c7f1df9cf36a27c7c/episodes",
-  "api_count": 150,
+  "api_count": 151,
   "bolumler": [
    {
     "name": "Aslı Özkaya İle Bir Şansım Olsa 242. Bölüm",
@@ -61765,6 +61772,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/pazar.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b24cb9bbd2a1d5e0ac32e7a&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 391
+   },
+   {
+    "name": "Aslı Özkaya İle Bir Şansım Olsa 392. Bölüm",
+    "clean_name": "392. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/ctesi(6).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2e0dc5bd2a1d5e0ac33119&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 392
    }
   ]
  },
