@@ -35704,7 +35704,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/didem_arslan_yilmazla_vazgecme_web_1242x1730_p3(2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6a8837c73a20ecdc5d37057e/episodes",
-  "api_count": 79,
+  "api_count": 80,
   "bolumler": [
    {
     "name": "Didem Arslan Yılmaz'la Vazgeçme 1. Bölüm",
@@ -36258,6 +36258,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/didem79.png",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2d662bbd2a1d5e0ac330f4&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 79
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 80. Bölüm",
+    "clean_name": "80. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/didem80.png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2ea755bd2a1d5e0ac33215&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 80
    }
   ]
  },
@@ -39607,7 +39614,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 3014,
+  "api_count": 3015,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -56981,6 +56988,13 @@
     "clean_name": "25. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/258(2).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0722fdd048d568da6772aa&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 25
+   },
+   {
+    "name": "Star Haber 25 Aralık 2026 Ana Haber",
+    "clean_name": "25. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/25ara.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2ebb8fbd2a1d5e0ac3321c&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 25
    },
    {
