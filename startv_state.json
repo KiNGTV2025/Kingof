@@ -35704,7 +35704,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/didem_arslan_yilmazla_vazgecme_web_1242x1730_p3(2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6a8837c73a20ecdc5d37057e/episodes",
-  "api_count": 80,
+  "api_count": 82,
   "bolumler": [
    {
     "name": "Didem Arslan Yılmaz'la Vazgeçme 1. Bölüm",
@@ -36265,6 +36265,20 @@
     "img": "https://media.startv.com.tr/star-tv/images/didem80.png",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2ea755bd2a1d5e0ac33215&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 80
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 81. Bölüm",
+    "clean_name": "81. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/2(278).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b32a2f5dd670fef6193be18&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 81
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 82. Bölüm",
+    "clean_name": "82. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/4(263).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b33f122dd670fef6193be6e&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 82
    }
   ]
  },
@@ -114621,7 +114635,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/d(10).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6abd13b7d3270c47b7874044/episodes",
-  "api_count": 56,
+  "api_count": 57,
   "bolumler": [
    {
     "name": "Cansu Canan ile Bugün 1. Bölüm",
@@ -115014,6 +115028,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/cansu57web.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b336fd9dd670fef6193be41&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 57
+   },
+   {
+    "name": "Cansu Canan ile Bugün 58. Bölüm",
+    "clean_name": "58. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/cansu(3).png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b34c543dd670fef6193bea1&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 58
    }
   ]
  }
