@@ -35704,7 +35704,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/didem_arslan_yilmazla_vazgecme_web_1242x1730_p3(2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6a8837c73a20ecdc5d37057e/episodes",
-  "api_count": 82,
+  "api_count": 83,
   "bolumler": [
    {
     "name": "Didem Arslan Yılmaz'la Vazgeçme 1. Bölüm",
@@ -36279,6 +36279,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/4(263).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b33f122dd670fef6193be6e&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 82
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 83. Bölüm",
+    "clean_name": "83. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/tv.png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b355102dd670fef6193bed8&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 83
    }
   ]
  },
@@ -39628,7 +39635,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 3016,
+  "api_count": 3020,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -58384,6 +58391,13 @@
     "episode_num": 27
    },
    {
+    "name": "Star Haber 27 Aralık 2026 Ana Haber",
+    "clean_name": "27. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/27aralik.png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b3156dddd670fef6193bdd3&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 27
+   },
+   {
     "name": "Star Haber 28 Eylül 2018 Ana Haber",
     "clean_name": "28. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/fdce8b5a4ae0a79501da9a1e.jpg",
@@ -59056,6 +59070,13 @@
     "episode_num": 28
    },
    {
+    "name": "Star Haber 28 Aralık 2026 Ana Haber",
+    "clean_name": "28. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/28aralik.png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b32a5cfdd670fef6193be1f&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 28
+   },
+   {
     "name": "Star Haber 29 Eylül 2018 Ana Haber",
     "clean_name": "29. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/a53b5a3741f3965533b5f7d5.jpg",
@@ -59700,6 +59721,13 @@
     "episode_num": 29
    },
    {
+    "name": "Star Haber 29 Aralık 2026 Ana Haber",
+    "clean_name": "29. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/29aralik.png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b33f625dd670fef6193be75&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 29
+   },
+   {
     "name": "Star Haber 30 Eylül 2018 Ana Haber",
     "clean_name": "30. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/3d6ebf394488a9e56b35008e.jpg",
@@ -60323,6 +60351,13 @@
     "episode_num": 30
    },
    {
+    "name": "Star Haber 30 Aralık 2026 Ana Haber",
+    "clean_name": "30. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/30aralik.png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b35518ddd670fef6193bede&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 30
+   },
+   {
     "name": "Star Haber 31 Ağustos 2018 Ana Haber",
     "clean_name": "31. Bölüm",
     "img": "https://media.startv.com.tr/star-tv/images/35f3b13c4019a67bcd73c751.jpg",
@@ -60735,7 +60770,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/bir_sansim_olsa_web_1242x1730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/66c43f6c7f1df9cf36a27c7c/episodes",
-  "api_count": 151,
+  "api_count": 152,
   "bolumler": [
    {
     "name": "Aslı Özkaya İle Bir Şansım Olsa 242. Bölüm",
@@ -61793,6 +61828,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/ctesi(6).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2e0dc5bd2a1d5e0ac33119&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 392
+   },
+   {
+    "name": "Aslı Özkaya İle Bir Şansım Olsa 393. Bölüm",
+    "clean_name": "393. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/paaa.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2e0e16bd2a1d5e0ac3311d&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 393
    }
   ]
  },
@@ -65625,7 +65667,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/5497895343908a50656374e6.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65391211f7378a107c20a549/episodes",
-  "api_count": 462,
+  "api_count": 463,
   "bolumler": [
    {
     "name": "Vahe ile Evdeki Mutluluk 1. Bölüm",
@@ -68860,6 +68902,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/gazi.jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b24d0b5bd2a1d5e0ac32e7e&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 463
+   },
+   {
+    "name": "Vahe ile Evdeki Mutluluk 464. Bölüm - Çankırı",
+    "clean_name": "464. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/eeb.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2e2931bd2a1d5e0ac331f1&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 464
    }
   ]
  },
@@ -114635,7 +114684,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/d(10).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6abd13b7d3270c47b7874044/episodes",
-  "api_count": 57,
+  "api_count": 58,
   "bolumler": [
    {
     "name": "Cansu Canan ile Bugün 1. Bölüm",
@@ -115035,6 +115084,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/cansu(3).png",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b34c543dd670fef6193bea1&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 58
+   },
+   {
+    "name": "Cansu Canan ile Bugün 59. Bölüm",
+    "clean_name": "59. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/sofra.jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b361d14dd670fef6193bee5&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 59
    }
   ]
  }
