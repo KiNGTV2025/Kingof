@@ -35704,7 +35704,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/didem_arslan_yilmazla_vazgecme_web_1242x1730_p3(2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/6a8837c73a20ecdc5d37057e/episodes",
-  "api_count": 83,
+  "api_count": 84,
   "bolumler": [
    {
     "name": "Didem Arslan Yılmaz'la Vazgeçme 1. Bölüm",
@@ -36286,6 +36286,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/tv.png",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b355102dd670fef6193bed8&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 83
+   },
+   {
+    "name": "Didem Arslan Yılmaz'la Vazgeçme 84. Bölüm",
+    "clean_name": "84. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/84.png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b3694a7dd670fef6193bf3d&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 84
    }
   ]
  },
@@ -39635,7 +39642,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/sta_1242x730.jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393879f7378a107c20badf/episodes",
-  "api_count": 3020,
+  "api_count": 3021,
   "bolumler": [
    {
     "name": "Star Haber 1 Eylül 2018 Ana Haber",
@@ -60757,6 +60764,13 @@
     "episode_num": 31
    },
    {
+    "name": "Star Haber 31 Aralık 2026 Ana Haber",
+    "clean_name": "31. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/31aralik.png",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b3699c4dd670fef6193bf44&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 31
+   },
+   {
     "name": "Star Haber Yüzen Ordu Anadolu",
     "clean_name": "Star Haber Yüzen Ordu Anadolu",
     "img": "https://media.startv.com.tr/star-tv/images/8e52e2154695bb01494f8910.jpg",
@@ -61843,7 +61857,7 @@
   "resim": "https://media.startv.com.tr/star-tv/images/t252lin-sahin (2).jpg",
   "type": "PROGRAM",
   "api_path": "/api/programs/65393731f7378a107c20b90c/episodes",
-  "api_count": 545,
+  "api_count": 546,
   "bolumler": [
    {
     "name": "Tülin Şahin ile Moda 1. Bölüm",
@@ -65659,6 +65673,13 @@
     "img": "https://media.startv.com.tr/star-tv/images/t252lin (2).jpg",
     "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b24d2f9bd2a1d5e0ac32e80&SecretKey=NtvApiSecret2014*&.m3u8",
     "episode_num": 546
+   },
+   {
+    "name": "Tülin Şahin ile Moda 547. Bölüm",
+    "clean_name": "547. Bölüm",
+    "img": "https://media.startv.com.tr/star-tv/images/t252lin (2).jpg",
+    "link": "https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2e0e47bd2a1d5e0ac3311f&SecretKey=NtvApiSecret2014*&.m3u8",
+    "episode_num": 547
    }
   ]
  },
