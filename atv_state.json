@@ -70386,6 +70386,12 @@
     "url": "https://httxxkbiqd.erbvr.com/vms/8/99/41/8994137e-e73d-480a-839a-1085ead54a09/8994137e-e73d-480a-839a-1085ead54a09_1080p_3000k.mp4",
     "page": "https://www.atv.com.tr/atv-ana-haber/10418-bolum/izle",
     "order": 10418
+   },
+   {
+    "name": "10419/Izle",
+    "url": "https://httxxkbiqd.erbvr.com/vms/8/3c/8d/83c8da09-8dbf-48b8-ae05-81dca32ba834/83c8da09-8dbf-48b8-ae05-81dca32ba834_1080p_3000k.mp4",
+    "page": "https://www.atv.com.tr/atv-ana-haber/10419-bolum/izle",
+    "order": 10419
    }
   ]
  },
@@ -98943,6 +98949,19 @@
     "url": "https://httxxkbiqd.erbvr.com/vms/7/42/22/742228d8-cbef-4fd5-9e16-912e9edda32d/742228d8-cbef-4fd5-9e16-912e9edda32d_1080p_3000k.mp4",
     "page": "https://www.atv.com.tr/atvde-hafta-sonu/883-bolum/izle",
     "order": 883
+   }
+  ]
+ },
+ "hamal": {
+  "name": "Hamal",
+  "group": "DIZI",
+  "logo": "https://iaatv.tmgrup.com.tr/1c8c84/295/410/0/0/295/410",
+  "episodes": [
+   {
+    "name": "1/Izle. Bölüm",
+    "url": "https://httxxkbiqd.erbvr.com/vms/3/20/af/320af4dc-e72f-45c9-8897-c0561644a9f6/320af4dc-e72f-45c9-8897-c0561644a9f6_1080p_3000k.mp4",
+    "page": "https://www.atv.com.tr/hamal/1-bolum/izle",
+    "order": 1
    }
   ]
  }
